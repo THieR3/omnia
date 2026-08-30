@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+*.db
+venv/
+.venv/
+instance/
+migrations/versions/*.py
+.DS_Store
+
+# Projet séparé (dashboard KPI Tkinter/Excel), pas Omnia
+kpi_monitor/
